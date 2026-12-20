@@ -47,6 +47,13 @@ function render(page){
     "insights/ai-search-google-visibility-local-business.html":"AI Search Visibility Guide",
     "insights/designing-website-customer-journey.html":"Customer Journey Guide",
     "insights/website-design-cost-in-bangalore.html":"Website Design Cost Guide",
+    "insights/get-more-dental-patients-online.html":"Get More Dental Patients Online",
+    "insights/get-more-restaurant-customers.html":"Get More Restaurant Customers Online",
+    "insights/essential-business-website-pages.html":"Essential Business Website Pages",
+    "insights/choose-website-design-company.html":"How to Choose a Website Design Company",
+    "insights/how-to-get-more-google-reviews.html":"How to Get More Google Reviews",
+    "insights/website-vs-social-media-business.html":"Website vs Social Media for Business",
+    "insights/increase-website-enquiries.html":"How to Increase Website Enquiries",
     "restaurants.html":"Restaurants & Cafes",
     "professional-services.html":"Professional Services",
     "website-design-whitefield.html":"Whitefield Web Design",
@@ -67,6 +74,13 @@ function render(page){
     "insights/ai-search-google-visibility-local-business.html":["Insights","insights.html"],
     "insights/designing-website-customer-journey.html":["Insights","insights.html"],
     "insights/website-design-cost-in-bangalore.html":["Insights","insights.html"],
+    "insights/get-more-dental-patients-online.html":["Insights","insights.html"],
+    "insights/get-more-restaurant-customers.html":["Insights","insights.html"],
+    "insights/essential-business-website-pages.html":["Insights","insights.html"],
+    "insights/choose-website-design-company.html":["Insights","insights.html"],
+    "insights/how-to-get-more-google-reviews.html":["Insights","insights.html"],
+    "insights/website-vs-social-media-business.html":["Insights","insights.html"],
+    "insights/increase-website-enquiries.html":["Insights","insights.html"],
     "restaurants.html":["Solutions","solutions.html"],
     "professional-services.html":["Solutions","solutions.html"],
     "website-design-whitefield.html":["Solutions","solutions.html"],
@@ -103,6 +117,27 @@ function render(page){
       en: "Website Design Cost Guide",
       kn: "ವೆಬ್‌ಸೈಟ್ ವಿನ್ಯಾಸ ವೆಚ್ಚ ಗೈಡ್",
       hi: "वेबसाइट डिज़ाइन लागत गाइड"
+    },
+    "insights/get-more-dental-patients-online.html": {
+      en: "Get More Dental Patients Online"
+    },
+    "insights/get-more-restaurant-customers.html": {
+      en: "Get More Restaurant Customers Online"
+    },
+    "insights/essential-business-website-pages.html": {
+      en: "Essential Business Website Pages"
+    },
+    "insights/choose-website-design-company.html": {
+      en: "How to Choose a Website Design Company"
+    },
+    "insights/how-to-get-more-google-reviews.html": {
+      en: "How to Get More Google Reviews"
+    },
+    "insights/website-vs-social-media-business.html": {
+      en: "Website vs Social Media for Business"
+    },
+    "insights/increase-website-enquiries.html": {
+      en: "How to Increase Website Enquiries"
     },
     "restaurants.html": {
       en: "Restaurants & Cafes",
@@ -736,6 +771,48 @@ function render(page){
             "position": 7,
             "url": "https://www.gyanart.com/insights/why-website-not-generating-leads.html",
             "name": "Why Your Website Is Not Generating Leads"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "url": "https://www.gyanart.com/insights/get-more-dental-patients-online.html",
+            "name": "How to Get More Dental Patients Online"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "url": "https://www.gyanart.com/insights/get-more-restaurant-customers.html",
+            "name": "How to Get More Restaurant Customers Online"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "url": "https://www.gyanart.com/insights/essential-business-website-pages.html",
+            "name": "What Pages Should a Business Website Have?"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "url": "https://www.gyanart.com/insights/choose-website-design-company.html",
+            "name": "How to Choose a Website Design Company"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "url": "https://www.gyanart.com/insights/how-to-get-more-google-reviews.html",
+            "name": "How to Get More Google Reviews for a Business"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "url": "https://www.gyanart.com/insights/website-vs-social-media-business.html",
+            "name": "Website vs Social Media for a Small Business"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "url": "https://www.gyanart.com/insights/increase-website-enquiries.html",
+            "name": "How to Increase Website Enquiries"
           }
         ]
       }
@@ -816,8 +893,8 @@ function render(page){
           "url": "https://www.gyanart.com/assets/og-gyanart.svg"
         }
       },
-      "datePublished": "2026-10-20",
-      "dateModified": "2026-10-20"
+      "datePublished": page.datePublished || "2026-10-20",
+      "dateModified": page.dateModified || page.datePublished || "2026-10-20"
     };
     pageSchemaTags += '<script type="application/ld+json">' + JSON.stringify(articleSchema) + '</script>\n';
   }
@@ -1089,7 +1166,8 @@ const sitemapUrls=pages.filter(page=>!page.noindex).map(page=>{
   const isHome=page.isHome||page.output==="index.html";
   const priority=isHome?"1.0":(page.output==="pricing.html"||page.output==="website-design.html"||page.output==="solutions.html"?"0.9":"0.8");
   const changefreq=isHome?"weekly":"monthly";
-  return '  <url>\n    <loc>'+url+'</loc>\n    <lastmod>2026-10-20</lastmod>\n    <changefreq>'+changefreq+'</changefreq>\n    <priority>'+priority+'</priority>\n  </url>';
+  const lastmod=page.lastmod||page.dateModified||page.datePublished||"2026-10-20";
+  return '  <url>\n    <loc>'+url+'</loc>\n    <lastmod>'+lastmod+'</lastmod>\n    <changefreq>'+changefreq+'</changefreq>\n    <priority>'+priority+'</priority>\n  </url>';
 }).join("\n");
 const sitemapXml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+sitemapUrls+'\n</urlset>\n';
 fs.writeFileSync(path.join(dist,"sitemap.xml"),sitemapXml);

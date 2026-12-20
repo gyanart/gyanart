@@ -855,5 +855,75 @@
     "description": "A practical website SEO audit covering crawlability, indexing, search intent, content, internal links, mobile experience and prioritised next steps.",
     "noBreadcrumbs": true,
     "translationOptional": true
+  },
+  {
+    "output": "insights/get-more-dental-patients-online.html",
+    "content": "pages/insights/get-more-dental-patients-online.html",
+    "slug": "insights/get-more-dental-patients-online.html",
+    "title": "How to Get More Dental Patients Online | Clinic Marketing Guide | GyanArt",
+    "description": "Practical ways dental clinics in India can attract local patients through Google Maps, clear treatment pages, ethical reviews and easier appointment booking.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "translationOptional": true
+  },
+  {
+    "output": "insights/get-more-restaurant-customers.html",
+    "content": "pages/insights/get-more-restaurant-customers.html",
+    "slug": "insights/get-more-restaurant-customers.html",
+    "title": "How to Get More Restaurant Customers Online | Hospitality Guide | GyanArt",
+    "description": "Attract more dine-in and takeaway customers with fast mobile web menus, accurate Google Maps directions, real food photos and direct WhatsApp table enquiries.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "translationOptional": true
+  },
+  {
+    "output": "insights/essential-business-website-pages.html",
+    "content": "pages/insights/essential-business-website-pages.html",
+    "slug": "insights/essential-business-website-pages.html",
+    "title": "What Pages Should a Business Website Have? | Site Structure Guide | GyanArt",
+    "description": "Learn which essential pages a small business website actually needs—Home, Services, About, Proof, Contact and Legal—and when to expand with guides or industry pages.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "translationOptional": true
+  },
+  {
+    "output": "insights/choose-website-design-company.html",
+    "content": "pages/insights/choose-website-design-company.html",
+    "slug": "insights/choose-website-design-company.html",
+    "title": "How to Choose a Website Design Company | 8-Question Checklist | GyanArt",
+    "description": "Use this 8-question checklist to compare website designers and agencies in India on ownership, scope, mobile quality, honest SEO basics and post-launch support.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "translationOptional": true
+  },
+  {
+    "output": "insights/how-to-get-more-google-reviews.html",
+    "content": "pages/insights/how-to-get-more-google-reviews.html",
+    "slug": "insights/how-to-get-more-google-reviews.html",
+    "title": "How to Get More Google Reviews Ethically | Local SEO Guide | GyanArt",
+    "description": "Practical, policy-safe ways to get more genuine Google reviews using direct review links, better timing, QR codes and calm owner responses.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "translationOptional": true
+  },
+  {
+    "output": "insights/website-vs-social-media-business.html",
+    "content": "pages/insights/website-vs-social-media-business.html",
+    "slug": "insights/website-vs-social-media-business.html",
+    "title": "Website vs Social Media for Small Business: Do You Need Both? | GyanArt",
+    "description": "Compare websites and social media for small businesses in India: discovery reach vs search visibility, platform ownership, trust and customer enquiries.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "translationOptional": true
+  },
+  {
+    "output": "insights/increase-website-enquiries.html",
+    "content": "pages/insights/increase-website-enquiries.html",
+    "slug": "insights/increase-website-enquiries.html",
+    "title": "How to Increase Website Enquiries Without Buying More Traffic | GyanArt",
+    "description": "Six practical UX and clarity fixes to turn existing website visitors into phone calls, WhatsApp messages and qualified enquiries.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "translationOptional": true
   }
 ]

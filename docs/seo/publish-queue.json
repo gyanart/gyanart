@@ -1,0 +1,56 @@
+{
+  "cadence": "weekly",
+  "preferredDay": "Monday",
+  "preferredTimeIST": "09:00",
+  "timezone": "Asia/Kolkata",
+  "minIntervalDays": 7,
+  "batchSize": "2",
+  "targetReadyDrafts": 2,
+  "lastPublishedDate": "2026-12-20",
+  "nextDueAt": "2026-12-28T09:00:00+05:30",
+  "autoCommitAndPush": true,
+  "stagingDir": "src/drafts/insights",
+  "readyDrafts": [],
+  "remainingPlaybookInsights": [
+    {
+      "slug": "improve-google-business-profile-ranking",
+      "primaryKeyword": "how to improve Google Business Profile ranking",
+      "priority": "P2",
+      "note": "Focus distinctly on Map Pack ranking factors and avoid duplicating insights/google-business-profile-local-seo-guide.html."
+    },
+    {
+      "slug": "digital-marketing-cost-india",
+      "primaryKeyword": "digital marketing cost in India for small business",
+      "priority": "P2",
+      "note": "Explain cost factors and budget ranges clearly without inventing unconfirmed GyanArt pricing."
+    },
+    {
+      "slug": "how-long-does-seo-take",
+      "primaryKeyword": "how long does SEO take to work",
+      "priority": "P3",
+      "note": "Give honest, non-guaranteed SEO timeline expectations for small/local businesses."
+    },
+    {
+      "slug": "improve-mobile-website-speed",
+      "primaryKeyword": "how to improve mobile website speed",
+      "priority": "P3",
+      "note": "Practical Core Web Vitals and mobile performance checklist for small-business websites."
+    }
+  ],
+  "evergreenFallbackPolicy": "Once remainingPlaybookInsights is empty, propose and draft fresh, non-duplicate, reader-first small-business UX, Local SEO, Google Business Profile, and website planning guides aligned with docs/seo/GYANART_SEO_PLAYBOOK.md Sections 7 and 11. Do NOT auto-publish unconfirmed commercial/industry/locality pages.",
+  "publishedHistory": [
+    {
+      "date": "2026-12-20",
+      "pages": [
+        "insights/get-more-dental-patients-online.html",
+        "insights/get-more-restaurant-customers.html",
+        "insights/essential-business-website-pages.html",
+        "insights/choose-website-design-company.html",
+        "insights/how-to-get-more-google-reviews.html",
+        "insights/website-vs-social-media-business.html",
+        "insights/increase-website-enquiries.html"
+      ],
+      "note": "Baseline Insights cluster batch (7 P2 guides) published and pushed to main."
+    }
+  ]
+}
