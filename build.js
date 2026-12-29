@@ -1151,9 +1151,17 @@ function render(page){
     '<link rel="icon" type="image/svg+xml" href="'+prefix+'favicon.svg">\n'+
     '<script>\n'+
     'if(window.location.hostname==="www.gyanart.com"||window.location.hostname==="gyanart.com"){\n'+
+    '(function(){\n'+
+    'var loaded=false;\n'+
+    'function loadAnalytics(){\n'+
+    'if(loaded)return;loaded=true;\n'+
     '(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "yxvmsm9pma");\n'+
     'var gs=document.createElement("script");gs.async=true;gs.src="https://www.googletagmanager.com/gtag/js?id=G-D0JCS746B6";document.head.appendChild(gs);\n'+
-    'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-D0JCS746B6");\n'+
+    'window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments);};window.gtag("js",new Date());window.gtag("config","G-D0JCS746B6");\n'+
+    '}\n'+
+    '["pointerdown","keydown","scroll","touchstart"].forEach(function(e){window.addEventListener(e,loadAnalytics,{once:true,passive:true});});\n'+
+    'window.addEventListener("load",function(){if("requestIdleCallback" in window){requestIdleCallback(loadAnalytics,{timeout:3500});}else{setTimeout(loadAnalytics,3000);}},{once:true});\n'+
+    '})();\n'+
     '}\n'+
     '</script>\n'+
     '</head>\n<body>\n'+nav+'\n<main>\n'+pageContent+'\n</main>\n'+foot+
@@ -1169,7 +1177,13 @@ function render(page){
 pages.forEach(render);
 ensure(path.join(dist,"css/site.css"));
 ensure(path.join(dist,"js/main.js"));
-fs.copyFileSync(path.join(src,"styles/site.css"),path.join(dist,"css/site.css"));
+const rawCss = fs.readFileSync(path.join(src,"styles/site.css"),"utf8");
+const minCss = rawCss
+  .replace(/\/\*[\s\S]*?\*\//g,"")
+  .replace(/\s+/g," ")
+  .replace(/\s*([{}:;,>~])\s*/g,"$1")
+  .trim();
+fs.writeFileSync(path.join(dist,"css/site.css"),minCss);
 fs.copyFileSync(path.join(src,"scripts/main.js"),path.join(dist,"js/main.js"));
 fs.copyFileSync(path.join(src,"favicon.svg"),path.join(dist,"favicon.svg"));
 ensure(path.join(dist,"assets/og-gyanart.svg"));
@@ -1257,9 +1271,12 @@ ErrorDocument 404 /404.html
   Header always set Permissions-Policy "geolocation=(), camera=(), microphone=()"
 </IfModule>
 
-# Keep HTML revalidatable so deployments appear promptly.
+# Keep HTML briefly cacheable while allowing deployments to appear promptly.
 <IfModule mod_headers.c>
-  <FilesMatch "\\.(html|php)$">
+  <FilesMatch "\\.html$">
+    Header set Cache-Control "public, max-age=300, stale-while-revalidate=600"
+  </FilesMatch>
+  <FilesMatch "\\.php$">
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
   <Files "submit-form.php">
