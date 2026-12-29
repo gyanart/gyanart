@@ -1152,6 +1152,7 @@ function render(page){
     '<script>\n'+
     'if(window.location.hostname==="www.gyanart.com"||window.location.hostname==="gyanart.com"){\n'+
     '(function(){\n'+
+    'if(navigator.webdriver||/bot|crawler|spider|headless|lighthouse|pagespeed|gptbot|oai-searchbot|chatgpt|claudebot|anthropic|perplexity|bytespider|ccbot|google-extended|uptimerobot|koality|curl|wget|python/i.test(navigator.userAgent||""))return;\n'+
     'var loaded=false;\n'+
     'function loadAnalytics(){\n'+
     'if(loaded)return;loaded=true;\n'+
