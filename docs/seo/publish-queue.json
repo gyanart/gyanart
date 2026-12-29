@@ -6,37 +6,43 @@
   "minIntervalDays": 7,
   "batchSize": "2",
   "targetReadyDrafts": 2,
-  "lastPublishedDate": "2026-12-20",
-  "nextDueAt": "2026-12-28T09:00:00+05:30",
+  "lastPublishedDate": "2026-12-29",
+  "nextDueAt": "2027-01-11T09:00:00+05:30",
   "autoCommitAndPush": true,
   "stagingDir": "src/drafts/insights",
-  "readyDrafts": [],
-  "remainingPlaybookInsights": [
-    {
-      "slug": "improve-google-business-profile-ranking",
-      "primaryKeyword": "how to improve Google Business Profile ranking",
-      "priority": "P2",
-      "note": "Focus distinctly on Map Pack ranking factors and avoid duplicating insights/google-business-profile-local-seo-guide.html."
-    },
-    {
-      "slug": "digital-marketing-cost-india",
-      "primaryKeyword": "digital marketing cost in India for small business",
-      "priority": "P2",
-      "note": "Explain cost factors and budget ranges clearly without inventing unconfirmed GyanArt pricing."
-    },
+  "readyDrafts": [
     {
       "slug": "how-long-does-seo-take",
-      "primaryKeyword": "how long does SEO take to work",
+      "file": "src/drafts/insights/how-long-does-seo-take.html",
+      "title": "How Long Does SEO Take to Work for a Small Business? | Timeline Guide | GyanArt",
+      "description": "Honest SEO timeline expectations for small and local businesses in India—what happens month by month, early progress signals, and when to pair SEO with ads.",
+      "crumbLabel": "How Long Does SEO Take?",
+      "incomingLinkPage": "src/pages/seo-services-small-business.html",
+      "keywords": [
+        "how long does SEO take to work",
+        "SEO results timeline",
+        "how long to rank on Google"
+      ],
       "priority": "P3",
-      "note": "Give honest, non-guaranteed SEO timeline expectations for small/local businesses."
+      "translationOptional": true
     },
     {
       "slug": "improve-mobile-website-speed",
-      "primaryKeyword": "how to improve mobile website speed",
+      "file": "src/drafts/insights/improve-mobile-website-speed.html",
+      "title": "How to Improve Mobile Website Speed for Small Businesses | Core Web Vitals Guide | GyanArt",
+      "description": "Practical mobile website speed checklist for small businesses—compress images, cut heavy third-party scripts, fix Core Web Vitals and speed up enquiries.",
+      "crumbLabel": "Improve Mobile Website Speed",
+      "incomingLinkPage": "src/pages/website-design.html",
+      "keywords": [
+        "how to improve mobile website speed",
+        "website slow on mobile",
+        "mobile website performance"
+      ],
       "priority": "P3",
-      "note": "Practical Core Web Vitals and mobile performance checklist for small-business websites."
+      "translationOptional": true
     }
   ],
+  "remainingPlaybookInsights": [],
   "evergreenFallbackPolicy": "Once remainingPlaybookInsights is empty, propose and draft fresh, non-duplicate, reader-first small-business UX, Local SEO, Google Business Profile, and website planning guides aligned with docs/seo/GYANART_SEO_PLAYBOOK.md Sections 7 and 11. Do NOT auto-publish unconfirmed commercial/industry/locality pages.",
   "publishedHistory": [
     {
@@ -51,6 +57,14 @@
         "insights/increase-website-enquiries.html"
       ],
       "note": "Baseline Insights cluster batch (7 P2 guides) published and pushed to main."
+    },
+    {
+      "date": "2026-12-29",
+      "pages": [
+        "insights/improve-google-business-profile-ranking.html",
+        "insights/digital-marketing-cost-india.html"
+      ],
+      "note": "Catch-up scheduled batch (2 P2 guides) promoted from readyDrafts, verified, and pushed to main."
     }
   ]
 }

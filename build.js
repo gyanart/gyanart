@@ -54,6 +54,8 @@ function render(page){
     "insights/how-to-get-more-google-reviews.html":"How to Get More Google Reviews",
     "insights/website-vs-social-media-business.html":"Website vs Social Media for Business",
     "insights/increase-website-enquiries.html":"How to Increase Website Enquiries",
+    "insights/improve-google-business-profile-ranking.html":"Improve Google Business Profile Ranking",
+    "insights/digital-marketing-cost-india.html":"Digital Marketing Cost in India",
     "restaurants.html":"Restaurants & Cafes",
     "professional-services.html":"Professional Services",
     "website-design-whitefield.html":"Whitefield Web Design",
@@ -81,6 +83,8 @@ function render(page){
     "insights/how-to-get-more-google-reviews.html":["Insights","insights.html"],
     "insights/website-vs-social-media-business.html":["Insights","insights.html"],
     "insights/increase-website-enquiries.html":["Insights","insights.html"],
+    "insights/improve-google-business-profile-ranking.html":["Insights","insights.html"],
+    "insights/digital-marketing-cost-india.html":["Insights","insights.html"],
     "restaurants.html":["Solutions","solutions.html"],
     "professional-services.html":["Solutions","solutions.html"],
     "website-design-whitefield.html":["Solutions","solutions.html"],
@@ -138,6 +142,12 @@ function render(page){
     },
     "insights/increase-website-enquiries.html": {
       en: "How to Increase Website Enquiries"
+    },
+    "insights/improve-google-business-profile-ranking.html": {
+      en: "Improve Google Business Profile Ranking"
+    },
+    "insights/digital-marketing-cost-india.html": {
+      en: "Digital Marketing Cost in India"
     },
     "restaurants.html": {
       en: "Restaurants & Cafes",
@@ -813,6 +823,18 @@ function render(page){
             "position": 14,
             "url": "https://www.gyanart.com/insights/increase-website-enquiries.html",
             "name": "How to Increase Website Enquiries"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "url": "https://www.gyanart.com/insights/improve-google-business-profile-ranking.html",
+            "name": "How to Improve Google Business Profile Ranking"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "url": "https://www.gyanart.com/insights/digital-marketing-cost-india.html",
+            "name": "Digital Marketing Cost in India for Small Businesses"
           }
         ]
       }
